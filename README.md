@@ -55,7 +55,6 @@ To get a local development environment running:
 - [Architecture Overview](./docs/ARCHITECTURE.md)
 - [Security Design](./docs/SECURITY.md)
 - [API Reference](./docs/API_REFERENCE.md)
-- [Deployment Guide](./docs/DEPLOYMENT.md)
 - [Contributing Guidelines](./CONTRIBUTING.md)
 
 ## License
